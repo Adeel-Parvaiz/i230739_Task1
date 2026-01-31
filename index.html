@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Art Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <div class="nav-container">
+
+            <div class="logo">
+                <svg width="50" height="50" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="25" cy="25" r="20" stroke="green" stroke-width="4" fill="yellow"/>
+                    <text x="25" y="30" text-anchor="middle" font-size="12" font-weight="bold">AG</text>
+                </svg>
+            </div>
+            <div class="nav-icons">
+                <a href="#login"><i class="fa-solid fa-user"></i></a> 
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <ul>
+                <li><a href="#gallery">Home</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#feedback">Feedback</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+
+            
+
+        </div>
+    </nav>
+</header>
+
+<main>
+
+<section id="gallery">
+    <h1>Art Gallery</h1>
+    <div class="gallery">
+
+        <article class="pics">
+            <img src="1.webp" alt="Blush Hour Painting">
+            <p>Blush Hour - Original Art <br>Rs.183,700.00</p>
+        </article>
+
+        <article class="pics">
+            <img src="2.webp" alt="Pink Pasture Painting">
+            <p>The Pink Pasture Patrol - Original Art <br>Rs.183,700.00</p>
+        </article>
+
+        <article class="pics">
+            <img src="3.webp" alt="Mane Character Energy">
+            <p>Mane Character Energy - Original Art <br> Rs.308,600.00</p>
+        </article>
+
+        <article class="pics">
+            <img src="4.jpg" alt="Sunset Hour Painting">
+            <p>Sunset Hour - Original Artwork <br>Rs.166,000.00 PKR</p>
+        </article>
+
+        <article class="pics">
+            <img src="5.webp" alt="La Isla Bonita">
+            <p>La Isla Bonita - Original Artwork<br>Rs.801,700.00</p>
+        </article>
+
+        <article class="pics">
+            <img src="6.webp" alt="Aqua Drift">
+            <p>Aqua Drift - Original Art<br>Rs.184,600.00 PKR</p>
+        </article>
+
+    </div>
+</section>
+
+<section id="feedback">
+    <h1>Feedback</h1>
+
+    <div class="feedback-container">
+        <form class="feedback-form">
+
+            <label>Name:</label>
+            <input type="text" class="fd_inside" placeholder="Enter your name">
+
+            <label>Email:</label>
+            <input type="email" class="fd_inside" placeholder="Enter your email">
+
+            <label>Your Feedback:</label>
+            <textarea rows="4" class="fd_inside" placeholder="Write your feedback"></textarea>
+
+            <label>Rate our Gallery:</label>
+            <select class="fd_inside">
+                <option>Excellent</option>
+                <option>Good</option>
+                <option>Average</option>
+                <option>Poor</option>
+            </select>
+
+            <button type="submit" class="fd_btn">Submit</button>
+
+        </form>
+    </div>
+</section>
+
+<section id="login">
+    <div class="login-box">
+        <h2>Login</h2>
+        <form>
+            <input type="text" placeholder="Enter Username">
+            <input type="password" placeholder="Enter Password">
+            <button>Login</button>
+            <p>Dont have an account? <a href="#signup">Signup</a></p>
+        </form>
+    </div>
+</section>
+
+<section id="signup">
+    <div class="signup-box">
+        <h2>Signup</h2>
+        <form>
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name">
+
+            <label>Email</label>
+            <input type="email" placeholder="Enter your email">
+
+            <label>Password</label>
+            <input type="password" placeholder="Enter password">
+
+            <label>Confirm Password</label>
+            <input type="password" placeholder="Confirm password">
+
+            <button type="submit">Create Account</button>
+
+            <p>Already have an account? <a href="#login">Login</a></p>
+        </form>
+    </div>
+</section>
+
+<section id="about">
+    <h1>About</h1>
+
+    <div class="about-container">
+
+        <div class="about-image">
+            <img src="7.webp" alt="Original Painting">
+        </div>
+
+        <div class="about-text">
+            <h3>Original Paintings</h3>
+            <p>
+                If you are looking for unique and affordable original artworks, then
+                Greenhouse Interiors has curated some of the best local talent just for you.
+                <br><br>
+                Brought together with the guidance of leading authority on interior style
+                and colour, Julia Green, each piece offers something unique, and we
+                encourage you to explore below to discover more about each.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+
+    <div class="newsletter">
+        <h2>JOIN OUR ART CIRCLE</h2>
+        <p>
+            Get updates on new artworks, exclusive deals, and upcoming exhibitions.
+            Subscribe to our newsletter today.
+        </p>
+
+        <div class="newsletter-box">
+            <input type="email" placeholder="Email address">
+            <button>→</button>
+        </div>
+    </div>
+
+    <div class="footer-content">
+
+        <div class="footer-col">
+            <h3>ART GALLERY</h3>
+            <p>
+                Since 2015, we have been showcasing creative and meaningful artwork
+                that brings inspiration and beauty into homes.
+            </p>
+        </div>
+
+        <div class="footer-col">
+            <h3>ABOUT US</h3>
+            <ul>
+                <li>Our Story</li>
+                <li>Gallery</li>
+                <li>Artists</li>
+                <li>Exhibitions</li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>OUR SERVICES</h3>
+            <ul>
+                <li>Art Consultation</li>
+                <li>Custom Paintings</li>
+                <li>Interior Art Design</li>
+                <li>Commercial Projects</li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>USEFUL LINKS</h3>
+            <ul>
+                <li>Contact Us</li>
+                <li>FAQs</li>
+                <li>Privacy Policy</li>
+                <li>Terms & Conditions</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Art Gallery. All Rights Reserved.</p>
+    </div>
+
+</footer>
+
+</body>
+</html>
